@@ -1,0 +1,43 @@
+/* Large laptop screens */
+@media screen and (max-width: 1200px) {
+  .contme { width: 400px; margin-right: 5%; }
+  .about-text { max-width: 500px; margin: 0 auto; }
+  .about-img { margin: 0 auto; display: block; }
+}
+
+/* Tablets (landscape) */
+@media screen and (max-width: 992px) {
+    .contact{
+    width: 90%;              /* make both narrower */
+    margin: 20px auto;       /* center horizontally */
+    float: none;             /* remove float */
+    border: none;            /* remove left border on contme */
+    padding: 0;
+    text-align: center;      /* center the form and text */
+  }
+  .header { display: none; }
+  .about-text { max-width: 400px; text-align: center; }
+  .contme { margin: 0 auto; width: 80%; border: none; }
+}
+
+/* Tablets (portrait) */
+@media screen and (max-width: 768px) {
+  .name { display: none; }
+  .header { display: block; }
+  .homepage { width: 90%; margin: 40px auto; text-align: center; }
+  .banner-img { max-width: 300px; margin: 20px auto; display: block; }
+  .about-text, .about-img { width: 90%; margin: 15px auto; text-align: center; }
+  .contact, .contme { width: 90%; margin: 20px auto; float: none; }
+  .skill-body { width: 90%; margin: auto; }
+  .skill { width: 45%; margin: 10px auto; }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 576px) {
+  .homepage { width: 100%; margin-top: 60px; }
+  .banner-img { max-width: 200px; }
+  .about-text { width: 95%; }
+  .about-img { width: 80%; }
+  .contact, .contme { width: 100%; margin: 10px auto; }
+  .skill { width: 100px; margin: 8px auto; }
+}

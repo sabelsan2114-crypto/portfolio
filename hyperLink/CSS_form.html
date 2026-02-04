@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>CSS form</title>
+      <meta name="description" content="Metro it and japanese language centre">
+     <meta name="keyword" content="CSS,Form,Regrestration,Regrestration form">
+     <meta name="author" content="Sabel">
+     <meta http--equiv="refrash"content="5"url="http://www.google.com">
+      <style type="text/css">
+          /*Regristoion design*/
+          h2{
+            text-align: center;
+          }
+          .font{
+            color:rgb(255, 255, 255);
+          }
+          div.rg{
+              background-color: rgba(108, 98, 2, 0.772);
+              width: 50%;
+              border: 2px solid pink;
+              border-radius: 20px;
+              margin: auto;
+              padding: 20px;
+          }
+          .row{
+            width: auto;
+            height: auto;
+         }
+         .row::after{
+            clear: both;
+            display: table;
+            content:"";
+         }
+         .col-25{
+            width: 25%;
+            float: left;
+         }
+         .col-75{
+            width: 75%;
+            float: left;
+         }
+         .label{
+            text-align: right;
+            margin-right: 5px;
+            padding-right: 5px;
+         }
+          .experienceLabel{
+            margin-top: 30px;
+         }
+         input[type=text]:focus{
+            width: 75%;
+        }
+        input[type=text]{
+            transition: width 0.4s ease-in-out;
+        }
+        input[type=text],input[type=date] ,select,textarea{
+            width: 60%;
+            padding: 15px;
+            margin: 12px;
+            border: 2px solid rgb(242, 0, 255);
+            border-radius: 10px;
+            display: block;
+            box-sizing: border-box;
+        }
+        input[type=text]:focus,select:focus{
+          background-color: rgba(255, 127, 236, 0.53);
+          outline: none;
+        }
+       /* input[type=select],select.search{
+            background-image: url(image/search-icon-05.jpg);
+            background-repeat: no-repeat;
+            background-position: 10px 10px;
+            padding-left: 35px;
+            margin-bottom: 3px;
+         }*/
+         input[type=submit]{
+          width: 100px;
+          background-color: rgba(21, 228, 21, 0.505);
+          border-radius: 5px;
+          border: none;
+          padding: 10px;
+          margin: 20px;
+         } 
+         input[type=reset]{
+          width: 100px;
+          background-color: rgba(228, 21, 21, 0.505);
+          border-radius: 5px;
+          border: none;
+          padding: 10px;
+          margin: 20px;
+         } 
+         input[type=reset]:hover {
+            background-color: red;
+            cursor: pointer;
+         }
+         input[type=submit]:hover {
+            background-color: aquamarine;
+            cursor: pointer;
+         }
+          @media screen and (max-width: 400px){
+           .col-25,.col-75,input[type=reset],input[type=sumit]{
+                width: 100%;
+           }
+           input[type=reset],input[type=sumit]{
+                width: 75%;
+           }
+           .col-25{
+            text-align: left;
+            margin-top: 0;
+            margin-left: 8px;
+           }
+        }
+      </style>
+   </head>
+   <body>
+      <div class="rg font">
+          <h2>Student Regrestration Form</h2>
+          <form action="#" name="Student-Regrestration-Form" method="get"></form>
+          <div class="row">
+            <!--First Name-->
+            <div class="col-25 ">
+               <label for="f-name">First Name</label>
+            </div>
+            <div class="col-75">
+                <input type="text" name="f-name" id="f-name" placeholder="Type First Name">
+            </div>
+            <!--Last Name-->
+            <div class="col-25">
+               <label for="l-name">Last Name</label>
+            </div>
+            <div class="col-75">
+                <input type="text" name="l-name" id="l-name" placeholder="Type Last Name">
+            </div>
+             <!--Birthday-->
+            <div class="col-25"><label for="dtd">Birthday</label></div>
+            <div class="col-75">
+                 <input type="date" name="btd" id="btd">
+            </div>
+             <!--country-->
+            <div class="col-25"><label for="country">Country Name</label></div>
+            <div class="col-75">
+                <select name="country" id="country">
+                     <option value="Mm" > Myanmar</option>
+                     <option value="JP" selected="selected">Japan</option>
+                     <option value="Ch">China</option>
+                     <option value="India">India</option>
+                     <option value="Korean">Korean</option>
+                     <option value="Singapore">Singapore</option>
+                </select>
+            </div>
+            <!--city-->            
+            <div class="col-25"><label for="City">City:</label></div>
+            <div class="col-75">
+               <input type="text" name="City" id="City" placeholder="Type City Name">
+            </div>
+            <!--experience-->            
+            <div class="col-25 experienceLabel"><label for="ar">Experience</label></div>
+            <div class="col-75">
+                <textarea name="ar" id="ar">Input your work experience</textarea> 
+           </div>
+            <!--reset summit-->            
+           <div class="col-75 label">
+            <input type="submit" name="s" id="s" > 
+            <input type="reset" name="c" id="c" value="Clear">
+           </div>
+          </div>
+      </div>
+   </body>
+</html>

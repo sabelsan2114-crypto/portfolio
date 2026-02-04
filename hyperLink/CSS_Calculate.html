@@ -1,0 +1,113 @@
+<!DOCTYPE html PUBLIC "//W3C//DtD XHTML 5 Transitional//EN">
+<html>
+    <head>
+        <title> CSS Calculator </title>
+        <meta name = "description" content="Create a table Using CSS">
+        <meta name="keywords" content="CSS Table,CSS design,CSS,CSS table decoration">
+        <meta name="author" content="Sabel">
+        <meta content="5" url="http://www,google.com">
+        <link rel="stylesheet"  href="https://fonts.googleapis.com/css?family=Sofia">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css">
+
+        <style type="text/css">
+            .icon-arrow{
+             position: fixed;
+             width: 20px;
+             height: 10px;
+             right: 7%;
+            bottom: 10%;
+           }
+          .icon-arrow-style{
+            font-size: 30px;
+           color: #6d00a8;
+           padding-top: 5px;
+          padding-left: 8px;
+           padding-right: 15px;
+            padding-bottom: 25px;
+          border: 2px solid rgb(12, 55, 77);
+           border-radius: 50%;
+             background-color: wheat;
+               }
+            h1{
+                text-align: center;
+            }
+            /*Table design*/
+            div.CalCulate{
+                max-width: 300px;
+                border: 1px solid black;
+                padding: 8px;
+                margin: auto;
+                border-radius: 10%;
+                background-color:rgba(225, 131, 225, 0.589) ;
+                border-color: blanchedalmond;
+            }
+            /*for button design*/
+            button { 
+                width:50px; 
+                margin: 10px;
+                height: 50px;
+                border-radius: 10px;
+                background-color: white;
+                border-color: blanchedalmond;
+                font-size: medium;
+            }
+            button.red{
+                background-color: rgb(255, 0, 0);
+            }
+            button:active {
+               background-color: rgba(128, 0, 128, 0.603);
+            }
+            button:hover{
+                color: rgb(240, 166, 56);
+            }
+            /*input text design*/
+            input.text{
+                height: 50px;
+                margin: 7px;
+                width: 280px;
+                border-radius: 10px;
+                background-color: white;
+                border-color: blanchedalmond;
+                font-size: larger;
+                outline: none;
+            }
+            /*for font design*/
+            .fontColor{
+                font-weight: bold;
+                color: palevioletred;
+                font-family:"Sofia",sans-serif;
+                text-shadow: 1px 1px purple;
+            }
+        </style>
+    </head>
+    <body >
+           <h1 class="fontColor">CSS Calculator</h1>
+           <div class="CalCulate">
+           <input class="text fontColor" type="text" name="InCal" id="InCal" >
+           <button class="red fontColor" id="AC" value="AC">AC</button>
+           <button class="fontColor " id="del" value="del">Del</button>
+           <button class="fontColor "  id="%" value="%">%</button>
+           <button class="fontColor"  id="/" value="/">/</button>
+           <button class="fontColor"  id="7" value="7">7</button>
+           <button class="fontColor"  id="8" value="8">8</button>
+           <button class="fontColor"  id="9" value="9">9</button>
+           <button class="fontColor"  id="*" value="*">*</button>
+           <button class="fontColor" id="4" value="4">4</button>
+           <button class="fontColor" id="5" value="5">5</button>
+           <button class="fontColor"  id="6" value="6">6</button>
+           <button class="fontColor"  id="-" value="-">-</button>
+           <button class="fontColor"  id="1" value="1">1</button>
+           <button class="fontColor"  id="2" value="2">2</button>
+           <button class="fontColor"  id="3" value="3">3</button>
+           <button class="fontColor"  id="+" value="+">+</button>
+           <button class="fontColor"  id="Mr" value="Mr">Mr</button>
+           <button class="fontColor"  id="0" value="0">0</button>
+           <button class="fontColor"  id="." value=".">.</button>
+           <button class="fontColor"  id="=" value="=">=</button>
+           </div>
+    </body>
+    <a href="../my_portfolio_1.html#program">
+  <i class="icon-arrow icon-arrow-style fa fa-arrow-left"></i>
+</a>
+    
+</html>
